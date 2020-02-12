@@ -14,6 +14,12 @@ git commit -m 'edited index.html and added images'
 git push
 ```
 The slide show is now available at https://aubreymoore.github.io/guam-ias-bolo.
+4. (Optional) I created a PDF version of the slide show pointing my Chrome browser at https://aubreymoore.github.io/guam-ias-bolo?print-pdf, then selecting File | Print | Save as PDF in the browser's menu and stored the resulting file as guam-ias-bolo/guam-ias-bolo.pdf. Finally, the PDF was pushed to GitHub using:
+```bash
+git add .
+git commit -m 'added pdf version of slide show'
+git push
+```
 
  
 

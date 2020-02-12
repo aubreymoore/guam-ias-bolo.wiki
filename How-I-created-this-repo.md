@@ -13,6 +13,7 @@ git add .
 git commit -m 'edited index.html and added images'
 git push
 ```
+The slide show is now available at https://aubreymoore.github.io/guam-ias-bolo.
 
  
 

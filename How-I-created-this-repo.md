@@ -7,4 +7,12 @@ git remote remove origin
 git remote add origin https://github.com/aubreymoore/guam-ias-bolo.git
 git push -u origin master
 ```
+3. On my local machine, I edited code for the slides in **index.html** and stored images in a directory which is cleverly named **images**. Edits were pushed to GitHub using:
+```bash
+git add .
+git commit -m 'edited index.html and added images'
+git push
+```
+
+ 
 

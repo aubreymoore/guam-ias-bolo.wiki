@@ -1,4 +1,4 @@
-Welcome to the guam-ias-bolo wiki!
+# Welcome to the guam-ias-bolo wiki!
 
 [[How I created this repo]]
 

@@ -26,6 +26,8 @@ git add .
 git commit -m 'added pdf version of slide show'
 git push
 ```
-The PDF is now available at 
+The PDF is now available at https://github.com/aubreymoore/guam-ias-bolo/blob/master/guam-ias-bolo.pdf.
+
+You can download this PDF file and use just about any PDF reader to make the presentation in **presentation mode**.
  
 

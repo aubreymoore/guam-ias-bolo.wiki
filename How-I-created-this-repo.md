@@ -26,6 +26,6 @@ git add .
 git commit -m 'added pdf version of slide show'
 git push
 ```
-
+The PDF is now available at 
  
 
